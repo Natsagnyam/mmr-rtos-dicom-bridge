@@ -69,3 +69,22 @@ ctest --test-dir tests/build --output-on-failure --output-junit tests/build/juni
 Optional: Qt6 Host Viewer BuildBashcmake -S qt_viewer -B qt_viewer/build
 cmake --build qt_viewer/build -j
 Verified Test ResultsRecorded on ASROCK-H81M using c++ (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0 and libgtest-dev 1.14.0:Check / SuiteResultDuration / NotesCompensatorTest.LeadLagStepMatchesDifferenceEquationPASS0.00sStaticRingTest.PushPopAndFullRejectPASS0.00sFrameCodecTest.RoundTripTargetCmdPASS0.00sFrameCodecTest.RejectsCorruptedCrcPASS0.00sFrameCodecTest.ClampsOutOfBoundsTargetPASS0.00sFrameCodecTest.CobsFramedTargetCmdAndEStopPASS0.00sCobsCodecTest.RoundTripWithZerosAndMaxRunPASS0.00sCobsCodecTest.RejectsEmbeddedZeroAndTruncationPASS0.00sPTY Loopback (pty_loopback_demo, raw mode)PASS/dev/pts/1, seq=1, yaw=12.5, depth=24Verification Log SnapshotRecordedCommit 8d038e3, 2026-12-30T14:31:41Z, tests/build/junit.xml(Note: After adding tests/test_coord_transform.cpp and coord_transform.hpp, re-run ./tools/record_verification.sh so the table reflects the 11-test build.)Git & Release HygieneBashcd ~/mmr-rtos-dicom-bridge
+
+## Verified Test Results
+
+Recorded on `ASROCK-H81M` (`c++ (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0`, `libgtest-dev 1.14.0`, commit `8d038e3`, `2026-12-30T14:31:41Z`, JUnit XML at `tests/build/junit.xml`):
+
+| Test / Check | Status | Duration / Notes |
+| :--- | :--- | :--- |
+| `CompensatorTest.LeadLagStepMatchesDifferenceEquation` | PASS | `0.00s` |
+| `StaticRingTest.PushPopAndFullReject` | PASS | `0.00s` |
+| `FrameCodecTest.RoundTripTargetCmd` | PASS | `0.00s` |
+| `FrameCodecTest.RejectsCorruptedCrc` | PASS | `0.00s` |
+| `FrameCodecTest.ClampsOutOfBoundsTarget` | PASS | `0.00s` |
+| `FrameCodecTest.CobsFramedTargetCmdAndEStop` | PASS | `0.00s` |
+| `CobsCodecTest.RoundTripWithZerosAndMaxRun` | PASS | `0.00s` |
+| `CobsCodecTest.RejectsEmbeddedZeroAndTruncation` | PASS | `0.00s` |
+| PTY Loopback (`pty_loopback_demo`, raw mode) | PASS | `/dev/pts/1`, `seq=1`, `yaw=12.5`, `depth=24` |
+| **CTest Summary** | **100% PASS (8/8)** | Total real time: `0.04s` |
+
+> Note: After adding `CoordTransformTest.*` (`REQ-04`), re-run `./tools/record_verification.sh` to append the updated 11-test run to `docs/iso62304/verification_log.md`.
