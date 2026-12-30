@@ -1,0 +1,6 @@
+tests/build/
+qt_viewer/build/
+*.o
+*.a
+*.so
+*.out

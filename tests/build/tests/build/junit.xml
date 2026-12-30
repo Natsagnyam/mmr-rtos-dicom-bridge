@@ -6,9 +6,9 @@
 	skipped="0"
 	hostname=""
 	time="0"
-	timestamp="2026-12-30T22:30:49"
+	timestamp="2026-12-30T22:31:39"
 	>
-	<testcase name="CompensatorTest.LeadLagStepMatchesDifferenceEquation" classname="CompensatorTest.LeadLagStepMatchesDifferenceEquation" time="0.00230921" status="run">
+	<testcase name="CompensatorTest.LeadLagStepMatchesDifferenceEquation" classname="CompensatorTest.LeadLagStepMatchesDifferenceEquation" time="0.0109364" status="run">
 		<properties/>
 		<system-out>Running main() from ./googletest/src/gtest_main.cc
 Note: Google Test filter = CompensatorTest.LeadLagStepMatchesDifferenceEquation
@@ -24,7 +24,7 @@ Note: Google Test filter = CompensatorTest.LeadLagStepMatchesDifferenceEquation
 [  PASSED  ] 1 test.
 </system-out>
 	</testcase>
-	<testcase name="StaticRingTest.PushPopAndFullReject" classname="StaticRingTest.PushPopAndFullReject" time="0.00224263" status="run">
+	<testcase name="StaticRingTest.PushPopAndFullReject" classname="StaticRingTest.PushPopAndFullReject" time="0.00302083" status="run">
 		<properties/>
 		<system-out>Running main() from ./googletest/src/gtest_main.cc
 Note: Google Test filter = StaticRingTest.PushPopAndFullReject
@@ -40,7 +40,7 @@ Note: Google Test filter = StaticRingTest.PushPopAndFullReject
 [  PASSED  ] 1 test.
 </system-out>
 	</testcase>
-	<testcase name="FrameCodecTest.RoundTripTargetCmd" classname="FrameCodecTest.RoundTripTargetCmd" time="0.00209778" status="run">
+	<testcase name="FrameCodecTest.RoundTripTargetCmd" classname="FrameCodecTest.RoundTripTargetCmd" time="0.0053167" status="run">
 		<properties/>
 		<system-out>Running main() from ./googletest/src/gtest_main.cc
 Note: Google Test filter = FrameCodecTest.RoundTripTargetCmd
@@ -56,7 +56,7 @@ Note: Google Test filter = FrameCodecTest.RoundTripTargetCmd
 [  PASSED  ] 1 test.
 </system-out>
 	</testcase>
-	<testcase name="FrameCodecTest.RejectsCorruptedCrc" classname="FrameCodecTest.RejectsCorruptedCrc" time="0.00212615" status="run">
+	<testcase name="FrameCodecTest.RejectsCorruptedCrc" classname="FrameCodecTest.RejectsCorruptedCrc" time="0.00326093" status="run">
 		<properties/>
 		<system-out>Running main() from ./googletest/src/gtest_main.cc
 Note: Google Test filter = FrameCodecTest.RejectsCorruptedCrc
@@ -72,7 +72,7 @@ Note: Google Test filter = FrameCodecTest.RejectsCorruptedCrc
 [  PASSED  ] 1 test.
 </system-out>
 	</testcase>
-	<testcase name="FrameCodecTest.ClampsOutOfBoundsTarget" classname="FrameCodecTest.ClampsOutOfBoundsTarget" time="0.00225279" status="run">
+	<testcase name="FrameCodecTest.ClampsOutOfBoundsTarget" classname="FrameCodecTest.ClampsOutOfBoundsTarget" time="0.00486402" status="run">
 		<properties/>
 		<system-out>Running main() from ./googletest/src/gtest_main.cc
 Note: Google Test filter = FrameCodecTest.ClampsOutOfBoundsTarget
@@ -88,7 +88,7 @@ Note: Google Test filter = FrameCodecTest.ClampsOutOfBoundsTarget
 [  PASSED  ] 1 test.
 </system-out>
 	</testcase>
-	<testcase name="FrameCodecTest.CobsFramedTargetCmdAndEStop" classname="FrameCodecTest.CobsFramedTargetCmdAndEStop" time="0.00203265" status="run">
+	<testcase name="FrameCodecTest.CobsFramedTargetCmdAndEStop" classname="FrameCodecTest.CobsFramedTargetCmdAndEStop" time="0.00231598" status="run">
 		<properties/>
 		<system-out>Running main() from ./googletest/src/gtest_main.cc
 Note: Google Test filter = FrameCodecTest.CobsFramedTargetCmdAndEStop
@@ -104,7 +104,7 @@ Note: Google Test filter = FrameCodecTest.CobsFramedTargetCmdAndEStop
 [  PASSED  ] 1 test.
 </system-out>
 	</testcase>
-	<testcase name="CobsCodecTest.RoundTripWithZerosAndMaxRun" classname="CobsCodecTest.RoundTripWithZerosAndMaxRun" time="0.00463076" status="run">
+	<testcase name="CobsCodecTest.RoundTripWithZerosAndMaxRun" classname="CobsCodecTest.RoundTripWithZerosAndMaxRun" time="0.00217325" status="run">
 		<properties/>
 		<system-out>Running main() from ./googletest/src/gtest_main.cc
 Note: Google Test filter = CobsCodecTest.RoundTripWithZerosAndMaxRun
@@ -116,11 +116,11 @@ Note: Google Test filter = CobsCodecTest.RoundTripWithZerosAndMaxRun
 [----------] 1 test from CobsCodecTest (0 ms total)
 
 [----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (1 ms total)
+[==========] 1 test from 1 test suite ran. (0 ms total)
 [  PASSED  ] 1 test.
 </system-out>
 	</testcase>
-	<testcase name="CobsCodecTest.RejectsEmbeddedZeroAndTruncation" classname="CobsCodecTest.RejectsEmbeddedZeroAndTruncation" time="0.00441737" status="run">
+	<testcase name="CobsCodecTest.RejectsEmbeddedZeroAndTruncation" classname="CobsCodecTest.RejectsEmbeddedZeroAndTruncation" time="0.0020994" status="run">
 		<properties/>
 		<system-out>Running main() from ./googletest/src/gtest_main.cc
 Note: Google Test filter = CobsCodecTest.RejectsEmbeddedZeroAndTruncation

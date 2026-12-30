@@ -1,9 +1,9 @@
-CompensatorTest.LeadLagStepMatchesDifferenceEquation 3 0.000769735
-StaticRingTest.PushPopAndFullReject 3 0.000747544
-FrameCodecTest.RoundTripTargetCmd 3 0.00069926
-FrameCodecTest.RejectsCorruptedCrc 3 0.000708717
-FrameCodecTest.ClampsOutOfBoundsTarget 3 0.00075093
-FrameCodecTest.CobsFramedTargetCmdAndEStop 2 0.00101632
-CobsCodecTest.RoundTripWithZerosAndMaxRun 2 0.00231538
-CobsCodecTest.RejectsEmbeddedZeroAndTruncation 2 0.00220868
+CompensatorTest.LeadLagStepMatchesDifferenceEquation 4 0.00273411
+StaticRingTest.PushPopAndFullReject 4 0.000755207
+FrameCodecTest.RoundTripTargetCmd 4 0.00132917
+FrameCodecTest.RejectsCorruptedCrc 4 0.000815233
+FrameCodecTest.ClampsOutOfBoundsTarget 4 0.001216
+FrameCodecTest.CobsFramedTargetCmdAndEStop 3 0.000771993
+CobsCodecTest.RoundTripWithZerosAndMaxRun 3 0.000724416
+CobsCodecTest.RejectsEmbeddedZeroAndTruncation 3 0.000699801
 ---
