@@ -56,3 +56,34 @@ cd ~/mmr-dicom-rtos-bridge
 ## License
 
 MIT License — see [LICENSE](LICENSE).
+
+## Verification Snapshot (CTest)
+
+```text
+natska@ASROCK-H81M:~/mmr-dicom-rtos-bridge$ cd ~/mmr-dicom-rtos-bridge
+find . -maxdepth 3 -name "CTestTestfile.cmake"
+./tests/build/CTestTestfile.cmake
+natska@ASROCK-H81M:~/mmr-dicom-rtos-bridge$ ctest --test-dir tests/build --output-on-failure
+Internal ctest changing into directory: /home/natska/mmr-dicom-rtos-bridge/tests/build
+Test project /home/natska/mmr-dicom-rtos-bridge/tests/build
+    Start 1: CompensatorTest.LeadLagStepMatchesDifferenceEquation
+1/8 Test #1: CompensatorTest.LeadLagStepMatchesDifferenceEquation ...   Passed    0.13 sec
+    Start 2: StaticRingTest.PushPopAndFullReject
+2/8 Test #2: StaticRingTest.PushPopAndFullReject ....................   Passed    0.00 sec
+    Start 3: FrameCodecTest.RoundTripTargetCmd
+3/8 Test #3: FrameCodecTest.RoundTripTargetCmd ......................   Passed    0.00 sec
+    Start 4: FrameCodecTest.RejectsCorruptedCrc
+4/8 Test #4: FrameCodecTest.RejectsCorruptedCrc .....................   Passed    0.00 sec
+    Start 5: FrameCodecTest.ClampsOutOfBoundsTarget
+5/8 Test #5: FrameCodecTest.ClampsOutOfBoundsTarget .................   Passed    0.00 sec
+    Start 6: FrameCodecTest.CobsFramedTargetCmdAndEStop
+6/8 Test #6: FrameCodecTest.CobsFramedTargetCmdAndEStop .............   Passed    0.00 sec
+    Start 7: CobsCodecTest.RoundTripWithZerosAndMaxRun
+7/8 Test #7: CobsCodecTest.RoundTripWithZerosAndMaxRun ..............   Passed    0.00 sec
+    Start 8: CobsCodecTest.RejectsEmbeddedZeroAndTruncation
+8/8 Test #8: CobsCodecTest.RejectsEmbeddedZeroAndTruncation .........   Passed    0.00 sec
+
+100% tests passed, 0 tests failed out of 8
+
+Total Test time (real) =   0.41 sec
+natska@ASROCK-H81M:~/mmr-dicom-rtos-bridge$

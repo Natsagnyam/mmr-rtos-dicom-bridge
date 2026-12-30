@@ -1,10 +1,10 @@
-Start testing: Dec 30 22:31 +08
+Start testing: Dec 30 23:35 +08
 ----------------------------------------------------------
 1/8 Testing: CompensatorTest.LeadLagStepMatchesDifferenceEquation
 1/8 Test: CompensatorTest.LeadLagStepMatchesDifferenceEquation
 Command: "/home/natska/mmr-dicom-rtos-bridge/tests/build/mmr_tests" "--gtest_filter=CompensatorTest.LeadLagStepMatchesDifferenceEquation" "--gtest_also_run_disabled_tests"
 Directory: /home/natska/mmr-dicom-rtos-bridge/tests/build
-"CompensatorTest.LeadLagStepMatchesDifferenceEquation" start time: Dec 30 22:31 +08
+"CompensatorTest.LeadLagStepMatchesDifferenceEquation" start time: Dec 30 23:35 +08
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -20,10 +20,10 @@ Note: Google Test filter = CompensatorTest.LeadLagStepMatchesDifferenceEquation
 [==========] 1 test from 1 test suite ran. (0 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.01 sec
+Test time =   0.13 sec
 ----------------------------------------------------------
 Test Passed.
-"CompensatorTest.LeadLagStepMatchesDifferenceEquation" end time: Dec 30 22:31 +08
+"CompensatorTest.LeadLagStepMatchesDifferenceEquation" end time: Dec 30 23:35 +08
 "CompensatorTest.LeadLagStepMatchesDifferenceEquation" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -31,7 +31,7 @@ Test Passed.
 2/8 Test: StaticRingTest.PushPopAndFullReject
 Command: "/home/natska/mmr-dicom-rtos-bridge/tests/build/mmr_tests" "--gtest_filter=StaticRingTest.PushPopAndFullReject" "--gtest_also_run_disabled_tests"
 Directory: /home/natska/mmr-dicom-rtos-bridge/tests/build
-"StaticRingTest.PushPopAndFullReject" start time: Dec 30 22:31 +08
+"StaticRingTest.PushPopAndFullReject" start time: Dec 30 23:35 +08
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -50,7 +50,7 @@ Note: Google Test filter = StaticRingTest.PushPopAndFullReject
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"StaticRingTest.PushPopAndFullReject" end time: Dec 30 22:31 +08
+"StaticRingTest.PushPopAndFullReject" end time: Dec 30 23:35 +08
 "StaticRingTest.PushPopAndFullReject" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -58,7 +58,7 @@ Test Passed.
 3/8 Test: FrameCodecTest.RoundTripTargetCmd
 Command: "/home/natska/mmr-dicom-rtos-bridge/tests/build/mmr_tests" "--gtest_filter=FrameCodecTest.RoundTripTargetCmd" "--gtest_also_run_disabled_tests"
 Directory: /home/natska/mmr-dicom-rtos-bridge/tests/build
-"FrameCodecTest.RoundTripTargetCmd" start time: Dec 30 22:31 +08
+"FrameCodecTest.RoundTripTargetCmd" start time: Dec 30 23:35 +08
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -74,10 +74,10 @@ Note: Google Test filter = FrameCodecTest.RoundTripTargetCmd
 [==========] 1 test from 1 test suite ran. (0 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.01 sec
+Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"FrameCodecTest.RoundTripTargetCmd" end time: Dec 30 22:31 +08
+"FrameCodecTest.RoundTripTargetCmd" end time: Dec 30 23:35 +08
 "FrameCodecTest.RoundTripTargetCmd" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -85,7 +85,7 @@ Test Passed.
 4/8 Test: FrameCodecTest.RejectsCorruptedCrc
 Command: "/home/natska/mmr-dicom-rtos-bridge/tests/build/mmr_tests" "--gtest_filter=FrameCodecTest.RejectsCorruptedCrc" "--gtest_also_run_disabled_tests"
 Directory: /home/natska/mmr-dicom-rtos-bridge/tests/build
-"FrameCodecTest.RejectsCorruptedCrc" start time: Dec 30 22:31 +08
+"FrameCodecTest.RejectsCorruptedCrc" start time: Dec 30 23:35 +08
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -104,7 +104,7 @@ Note: Google Test filter = FrameCodecTest.RejectsCorruptedCrc
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"FrameCodecTest.RejectsCorruptedCrc" end time: Dec 30 22:31 +08
+"FrameCodecTest.RejectsCorruptedCrc" end time: Dec 30 23:35 +08
 "FrameCodecTest.RejectsCorruptedCrc" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -112,7 +112,7 @@ Test Passed.
 5/8 Test: FrameCodecTest.ClampsOutOfBoundsTarget
 Command: "/home/natska/mmr-dicom-rtos-bridge/tests/build/mmr_tests" "--gtest_filter=FrameCodecTest.ClampsOutOfBoundsTarget" "--gtest_also_run_disabled_tests"
 Directory: /home/natska/mmr-dicom-rtos-bridge/tests/build
-"FrameCodecTest.ClampsOutOfBoundsTarget" start time: Dec 30 22:31 +08
+"FrameCodecTest.ClampsOutOfBoundsTarget" start time: Dec 30 23:35 +08
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -131,7 +131,7 @@ Note: Google Test filter = FrameCodecTest.ClampsOutOfBoundsTarget
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"FrameCodecTest.ClampsOutOfBoundsTarget" end time: Dec 30 22:31 +08
+"FrameCodecTest.ClampsOutOfBoundsTarget" end time: Dec 30 23:35 +08
 "FrameCodecTest.ClampsOutOfBoundsTarget" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -139,7 +139,7 @@ Test Passed.
 6/8 Test: FrameCodecTest.CobsFramedTargetCmdAndEStop
 Command: "/home/natska/mmr-dicom-rtos-bridge/tests/build/mmr_tests" "--gtest_filter=FrameCodecTest.CobsFramedTargetCmdAndEStop" "--gtest_also_run_disabled_tests"
 Directory: /home/natska/mmr-dicom-rtos-bridge/tests/build
-"FrameCodecTest.CobsFramedTargetCmdAndEStop" start time: Dec 30 22:31 +08
+"FrameCodecTest.CobsFramedTargetCmdAndEStop" start time: Dec 30 23:35 +08
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -158,7 +158,7 @@ Note: Google Test filter = FrameCodecTest.CobsFramedTargetCmdAndEStop
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"FrameCodecTest.CobsFramedTargetCmdAndEStop" end time: Dec 30 22:31 +08
+"FrameCodecTest.CobsFramedTargetCmdAndEStop" end time: Dec 30 23:35 +08
 "FrameCodecTest.CobsFramedTargetCmdAndEStop" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -166,7 +166,7 @@ Test Passed.
 7/8 Test: CobsCodecTest.RoundTripWithZerosAndMaxRun
 Command: "/home/natska/mmr-dicom-rtos-bridge/tests/build/mmr_tests" "--gtest_filter=CobsCodecTest.RoundTripWithZerosAndMaxRun" "--gtest_also_run_disabled_tests"
 Directory: /home/natska/mmr-dicom-rtos-bridge/tests/build
-"CobsCodecTest.RoundTripWithZerosAndMaxRun" start time: Dec 30 22:31 +08
+"CobsCodecTest.RoundTripWithZerosAndMaxRun" start time: Dec 30 23:35 +08
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -185,7 +185,7 @@ Note: Google Test filter = CobsCodecTest.RoundTripWithZerosAndMaxRun
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"CobsCodecTest.RoundTripWithZerosAndMaxRun" end time: Dec 30 22:31 +08
+"CobsCodecTest.RoundTripWithZerosAndMaxRun" end time: Dec 30 23:35 +08
 "CobsCodecTest.RoundTripWithZerosAndMaxRun" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -193,7 +193,7 @@ Test Passed.
 8/8 Test: CobsCodecTest.RejectsEmbeddedZeroAndTruncation
 Command: "/home/natska/mmr-dicom-rtos-bridge/tests/build/mmr_tests" "--gtest_filter=CobsCodecTest.RejectsEmbeddedZeroAndTruncation" "--gtest_also_run_disabled_tests"
 Directory: /home/natska/mmr-dicom-rtos-bridge/tests/build
-"CobsCodecTest.RejectsEmbeddedZeroAndTruncation" start time: Dec 30 22:31 +08
+"CobsCodecTest.RejectsEmbeddedZeroAndTruncation" start time: Dec 30 23:35 +08
 Output:
 ----------------------------------------------------------
 Running main() from ./googletest/src/gtest_main.cc
@@ -212,8 +212,8 @@ Note: Google Test filter = CobsCodecTest.RejectsEmbeddedZeroAndTruncation
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"CobsCodecTest.RejectsEmbeddedZeroAndTruncation" end time: Dec 30 22:31 +08
+"CobsCodecTest.RejectsEmbeddedZeroAndTruncation" end time: Dec 30 23:35 +08
 "CobsCodecTest.RejectsEmbeddedZeroAndTruncation" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-End testing: Dec 30 22:31 +08
+End testing: Dec 30 23:35 +08

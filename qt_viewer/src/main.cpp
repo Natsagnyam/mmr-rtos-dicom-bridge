@@ -1,4 +1,5 @@
 #include <QApplication>
+#include <QScreen>
 #include <QSlider>
 #include <QVBoxLayout>
 #include <QWidget>
@@ -92,7 +93,10 @@ int main(int argc, char** argv) {
     });
     timer.start(33);  // ~30 Hz UI refresh
 
-    win.resize(700, 540);
+    win.setWindowState((win.windowState() & ~Qt::WindowMinimized) | Qt::WindowMaximized);
     win.show();
+    QTimer::singleShot(50, &win, [&win]() {
+        win.showMaximized();
+    });
     return app.exec();
 }
