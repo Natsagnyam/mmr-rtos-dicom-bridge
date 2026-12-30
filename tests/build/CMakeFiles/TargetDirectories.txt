@@ -1,0 +1,4 @@
+/home/natska/mmr-dicom-rtos-bridge/tests/build/CMakeFiles/mmr_tests.dir
+/home/natska/mmr-dicom-rtos-bridge/tests/build/CMakeFiles/test.dir
+/home/natska/mmr-dicom-rtos-bridge/tests/build/CMakeFiles/edit_cache.dir
+/home/natska/mmr-dicom-rtos-bridge/tests/build/CMakeFiles/rebuild_cache.dir

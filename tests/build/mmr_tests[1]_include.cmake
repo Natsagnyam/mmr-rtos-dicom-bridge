@@ -1,0 +1,5 @@
+if(EXISTS "/home/natska/mmr-dicom-rtos-bridge/tests/build/mmr_tests[1]_tests.cmake")
+  include("/home/natska/mmr-dicom-rtos-bridge/tests/build/mmr_tests[1]_tests.cmake")
+else()
+  add_test(mmr_tests_NOT_BUILT mmr_tests_NOT_BUILT)
+endif()

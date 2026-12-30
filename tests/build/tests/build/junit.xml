@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="(empty)"
+	tests="8"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname=""
+	time="0"
+	timestamp="2026-12-30T22:30:49"
+	>
+	<testcase name="CompensatorTest.LeadLagStepMatchesDifferenceEquation" classname="CompensatorTest.LeadLagStepMatchesDifferenceEquation" time="0.00230921" status="run">
+		<properties/>
+		<system-out>Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = CompensatorTest.LeadLagStepMatchesDifferenceEquation
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CompensatorTest
+[ RUN      ] CompensatorTest.LeadLagStepMatchesDifferenceEquation
+[       OK ] CompensatorTest.LeadLagStepMatchesDifferenceEquation (0 ms)
+[----------] 1 test from CompensatorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="StaticRingTest.PushPopAndFullReject" classname="StaticRingTest.PushPopAndFullReject" time="0.00224263" status="run">
+		<properties/>
+		<system-out>Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = StaticRingTest.PushPopAndFullReject
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from StaticRingTest
+[ RUN      ] StaticRingTest.PushPopAndFullReject
+[       OK ] StaticRingTest.PushPopAndFullReject (0 ms)
+[----------] 1 test from StaticRingTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="FrameCodecTest.RoundTripTargetCmd" classname="FrameCodecTest.RoundTripTargetCmd" time="0.00209778" status="run">
+		<properties/>
+		<system-out>Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = FrameCodecTest.RoundTripTargetCmd
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FrameCodecTest
+[ RUN      ] FrameCodecTest.RoundTripTargetCmd
+[       OK ] FrameCodecTest.RoundTripTargetCmd (0 ms)
+[----------] 1 test from FrameCodecTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="FrameCodecTest.RejectsCorruptedCrc" classname="FrameCodecTest.RejectsCorruptedCrc" time="0.00212615" status="run">
+		<properties/>
+		<system-out>Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = FrameCodecTest.RejectsCorruptedCrc
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FrameCodecTest
+[ RUN      ] FrameCodecTest.RejectsCorruptedCrc
+[       OK ] FrameCodecTest.RejectsCorruptedCrc (0 ms)
+[----------] 1 test from FrameCodecTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="FrameCodecTest.ClampsOutOfBoundsTarget" classname="FrameCodecTest.ClampsOutOfBoundsTarget" time="0.00225279" status="run">
+		<properties/>
+		<system-out>Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = FrameCodecTest.ClampsOutOfBoundsTarget
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FrameCodecTest
+[ RUN      ] FrameCodecTest.ClampsOutOfBoundsTarget
+[       OK ] FrameCodecTest.ClampsOutOfBoundsTarget (0 ms)
+[----------] 1 test from FrameCodecTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="FrameCodecTest.CobsFramedTargetCmdAndEStop" classname="FrameCodecTest.CobsFramedTargetCmdAndEStop" time="0.00203265" status="run">
+		<properties/>
+		<system-out>Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = FrameCodecTest.CobsFramedTargetCmdAndEStop
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FrameCodecTest
+[ RUN      ] FrameCodecTest.CobsFramedTargetCmdAndEStop
+[       OK ] FrameCodecTest.CobsFramedTargetCmdAndEStop (0 ms)
+[----------] 1 test from FrameCodecTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="CobsCodecTest.RoundTripWithZerosAndMaxRun" classname="CobsCodecTest.RoundTripWithZerosAndMaxRun" time="0.00463076" status="run">
+		<properties/>
+		<system-out>Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = CobsCodecTest.RoundTripWithZerosAndMaxRun
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CobsCodecTest
+[ RUN      ] CobsCodecTest.RoundTripWithZerosAndMaxRun
+[       OK ] CobsCodecTest.RoundTripWithZerosAndMaxRun (0 ms)
+[----------] 1 test from CobsCodecTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="CobsCodecTest.RejectsEmbeddedZeroAndTruncation" classname="CobsCodecTest.RejectsEmbeddedZeroAndTruncation" time="0.00441737" status="run">
+		<properties/>
+		<system-out>Running main() from ./googletest/src/gtest_main.cc
+Note: Google Test filter = CobsCodecTest.RejectsEmbeddedZeroAndTruncation
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CobsCodecTest
+[ RUN      ] CobsCodecTest.RejectsEmbeddedZeroAndTruncation
+[       OK ] CobsCodecTest.RejectsEmbeddedZeroAndTruncation (0 ms)
+[----------] 1 test from CobsCodecTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+</testsuite>
