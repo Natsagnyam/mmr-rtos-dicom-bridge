@@ -23,16 +23,32 @@ Recorded on `ASROCK-H81M` (`g++ 13.3.0`, `libgtest-dev 1.14.0`, commit `8d038e3`
 
 ## Theory & Maths
 
-- **Lead-lag compensator:** $y[k] = K(b_0 x[k] + b_1 x[k-1]) - a_1 y[k-1]$
-- **Static ring buffer:** $\text{idx}_{\text{next}} = (\text{idx} + 1) \mathbin{\&} (2^n - 1)$ with `alignas(64)` isolation
-- **COBS + CRC-32:** $0\text{x}00$-delimited COBS frames with IEEE 802.3 CRC-32 (`0xEDB88320`)
-- **DICOM transforms:** $\mathbf{p}_{\text{RAS}} = \operatorname{diag}(-1, -1, 1)\,\mathbf{p}_{\text{LPS}}$, then $\mathbf{p}_{\text{robot}} = \mathbf{R}\mathbf{p}_{\text{src}} + \mathbf{t}$ with `std::isfinite` and workspace bounds checks
+- **Lead-lag compensator:**
+
+  $$y[k] = K(b_0 x[k] + b_1 x[k-1]) - a_1 y[k-1]$$
+
+- **Static ring buffer** (`alignas(64)` isolation, power-of-two mask):
+
+  ```cpp
+  idx_next = (idx + 1U) & ((1U << n) - 1U);
+  ```
+
+- **COBS + CRC-32:** `0x00`-delimited COBS frames with IEEE 802.3 CRC-32 (`0xEDB88320`).
+
+- **DICOM transforms** (`std::isfinite` and workspace bounds checks):
+
+  $$\mathbf{p}_{\text{RAS}} = \mathrm{diag}(-1, -1, 1)\,\mathbf{p}_{\text{LPS}}$$
+
+  $$\mathbf{p}_{\text{robot}} = \mathbf{R}\mathbf{p}_{\text{src}} + \mathbf{t}$$
 
 ## Build & Test
 
 ```bash
 sudo apt-get update && sudo apt-get install -y cmake g++ libgtest-dev
-cd ~/mmr-rtos-dicom-bridge
+cd ~/mmr-dicom-rtos-bridge
 ./tools/record_verification.sh
-License
-MIT License — see LICENSE.
+```
+
+## License
+
+MIT License — see [LICENSE](LICENSE).
