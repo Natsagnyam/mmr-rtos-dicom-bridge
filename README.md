@@ -37,9 +37,13 @@ Recorded on `ASROCK-H81M` (`g++ 13.3.0`, `libgtest-dev 1.14.0`, commit `8d038e3`
 
 - **DICOM transforms** (`std::isfinite` and workspace bounds checks):
 
-  $$\mathbf{p}_{\text{RAS}} = \mathrm{diag}(-1, -1, 1)\,\mathbf{p}_{\text{LPS}}$$
+$$
+\mathbf{p}_{\text{RAS}} = \mathrm{diag}(-1, -1, 1)\,\mathbf{p}_{\text{LPS}}
+$$
 
-  $$\mathbf{p}_{\text{robot}} = \mathbf{R}\mathbf{p}_{\text{src}} + \mathbf{t}$$
+$$
+\mathbf{p}_{\text{robot}} = \mathbf{R}\mathbf{p}_{\text{src}} + \mathbf{t}
+$$
 
 ## Build & Test
 
