@@ -72,7 +72,7 @@ Verified Test ResultsRecorded on ASROCK-H81M using c++ (Ubuntu 13.3.0-6ubuntu2~2
 
 ## Verified Test Results
 
-Recorded on `ASROCK-H81M` (`c++ (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0`, `libgtest-dev 1.14.0`, commit `8d038e3`, `2026-12-30T14:31:41Z`, JUnit XML at `tests/build/junit.xml`):
+Recorded on `ASROCK-H81M` (`c++ (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0`, `libgtest-dev 1.14.0`, commit `8d038e3`, `2026-12-30T14:31:41Z`, JUnit XML at `tests/build/junit.xml`).
 
 | Test / Check | Status | Duration / Notes |
 | :--- | :--- | :--- |
@@ -88,3 +88,8 @@ Recorded on `ASROCK-H81M` (`c++ (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0`, `libgt
 | **CTest Summary** | **100% PASS (8/8)** | Total real time: `0.04s` |
 
 > Note: After adding `CoordTransformTest.*` (`REQ-04`), re-run `./tools/record_verification.sh` to append the updated 11-test run to `docs/iso62304/verification_log.md`.
+
+## License
+
+MIT License — see [LICENSE](LICENSE).
+
