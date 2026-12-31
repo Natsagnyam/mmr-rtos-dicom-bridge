@@ -1,4 +1,5 @@
 #include <QApplication>
+#include "telemetry_bridge.hpp"
 #include <QScreen>
 #include <QSlider>
 #include <QVBoxLayout>
@@ -94,6 +95,27 @@ int main(int argc, char** argv) {
     timer.start(33);  // ~30 Hz UI refresh
 
     win.setWindowState((win.windowState() & ~Qt::WindowMinimized) | Qt::WindowMaximized);
+    mmr::TelemetryBridge bridge;
+    QString dev_path;
+    const QStringList args = QCoreApplication::arguments();
+    if (args.size() > 1) {
+        dev_path = args.at(1);
+        bridge.attach(dev_path);
+    }
+    auto* telem_timer = new QTimer(&win);
+    QObject::connect(telem_timer, &QTimer::timeout, &win, [&]() {
+        const auto st = bridge.poll();
+        if (st.serial_enabled && st.frames_rx > 0 && !st.link_stale) {
+            win.setWindowTitle(
+                QStringLiteral("MMR 3D ROI & Lead-Lag Control Prototype — %1")
+                    .arg(mmr::TelemetryBridge::format_status(st, dev_path)));
+        } else if (st.serial_enabled) {
+            win.setWindowTitle(
+                QStringLiteral("MMR 3D ROI & Lead-Lag Control Prototype — %1")
+                    .arg(mmr::TelemetryBridge::format_status(st, dev_path)));
+        }
+    });
+    telem_timer->start(50);
     win.show();
     QTimer::singleShot(50, &win, [&win]() {
         win.showMaximized();
